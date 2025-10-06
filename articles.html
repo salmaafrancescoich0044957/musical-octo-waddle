@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Articles | WellNest — Habits, Sleep & Energy</title>
+  <meta name="description" content="Simple, science‑based habits for better sleep, energy, and focus." />
+  <link rel="preload" href="style.css" as="style">
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body class="theme-auto">
+<header class="site-header">
+  <div class="container row space-between align-center">
+    <a class="logo" href="index.html">WellNest</a>
+    <nav id="nav" class="nav">
+      <button class="nav-toggle" aria-label="Toggle menu" onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="articles.html">Articles</a></li>
+        <li><a href="routines.html">Routines</a></li>
+        <li><a href="checklist.html">Checklist</a></li>
+        <li><a href="tools.html">Tools</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="actions">
+      <button id="themeBtn" class="btn ghost" onclick="toggleTheme()" aria-label="Toggle theme">🌓</button>
+    </div>
+  </div>
+</header>
+<main class="container">
+<section>
+  <h1>Articles</h1>
+  <div class="search row gap">
+    <input id="search" type="search" placeholder="Search articles…" oninput="filterCards('cards', this.value)" />
+    <span class="muted small">Try: sleep, food, focus</span>
+  </div>
+  <div id="cards" class="cards grid3">
+    <a class="card link" data-tags="sleep routine winddown" href="article-sleep-winddown.html">
+      <h3>Sleep wind‑down that works</h3>
+      <p>Simple routine to fall asleep faster.</p>
+    </a>
+    <a class="card link" data-tags="energy nutrition meals" href="article-energy-food.html">
+      <h3>Energy‑friendly meals</h3>
+      <p>Balanced options for steady energy.</p>
+    </a>
+    <a class="card link" data-tags="focus deep work block" href="article-focus-blocks.html">
+      <h3>Focus blocks 101</h3>
+      <p>Design sessions that stick.</p>
+    </a>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <form id="newsletter" class="newsletter" onsubmit="return subscribe(event)">
+      <label for="email">Weekly habit nudge</label>
+      <div class="row">
+        <input type="email" id="email" placeholder="you@example.com" required />
+        <button class="btn" type="submit">Subscribe</button>
+      </div>
+      <p id="news-msg" class="muted small" aria-live="polite"></p>
+    </form>
+    <div class="footer-meta row space-between align-center">
+      <p class="muted small">© 2025 WellNest. All rights reserved.</p>
+      <p class="muted small"><a href="privacy.html">Privacy</a></p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
